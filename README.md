@@ -37,12 +37,12 @@ Run the script from an standard or elevated PowerShell console session.
 
 ### Standard Live Display Run
 ```powershell
-powershell -ep bypass -file gojo_local.ps1
+powershell -ep bypass -file gojo.ps1
 ```
 
 ### Run with Automated JSON Extraction
 ```powershell
-powershell -ep bypass -file gojo_local.ps1 -ExportPath .\local_wins.json
+powershell -ep bypass -file gojo.ps1 -ExportPath .\local_wins.json
 ```
 
 ---
