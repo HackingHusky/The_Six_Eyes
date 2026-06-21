@@ -1,4 +1,6 @@
 # GojoLocal — Six Eyes Standalone Workstation Recon Framework
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/befe9014-e914-420a-b80d-2017fb42acfa" />
+
 
 A single-file, dependency-free, ultra-fast PowerShell enumeration script optimized for detecting local "quick wins" on standalone Windows workstations. 
 
